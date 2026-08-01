@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bifrhiddijhw7"]
+
+[ext_resource type="Script" path="res://Poetry/PoetryObjects/MainObjectArrayHolderScript.gd" id="1_s6yg7"]
+
+[node name="MainObjectArrayHolder" type="Node3D"]
+script = ExtResource("1_s6yg7")

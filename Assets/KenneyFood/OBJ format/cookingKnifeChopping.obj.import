@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://00j3631mnuh4"
+path="res://.godot/imported/cookingKnifeChopping.obj-10a419d88c6a6290cadfa74814293e70.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cookingKnifeChopping.obj-10a419d88c6a6290cadfa74814293e70.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cookingKnifeChopping.obj"
+dest_files=["res://.godot/imported/cookingKnifeChopping.obj-10a419d88c6a6290cadfa74814293e70.mesh", "res://.godot/imported/cookingKnifeChopping.obj-10a419d88c6a6290cadfa74814293e70.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

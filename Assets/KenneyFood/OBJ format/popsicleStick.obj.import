@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjn7yn26ffmob"
+path="res://.godot/imported/popsicleStick.obj-f9bf37f8577db35e31c5ab95dcebd5a1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/popsicleStick.obj-f9bf37f8577db35e31c5ab95dcebd5a1.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/popsicleStick.obj"
+dest_files=["res://.godot/imported/popsicleStick.obj-f9bf37f8577db35e31c5ab95dcebd5a1.mesh", "res://.godot/imported/popsicleStick.obj-f9bf37f8577db35e31c5ab95dcebd5a1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

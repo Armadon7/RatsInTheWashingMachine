@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bt0unh44qshcx"
+path="res://.godot/imported/pizzaCutter.obj-5eed175ccbbe50bb28481c299f8b5556.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pizzaCutter.obj-5eed175ccbbe50bb28481c299f8b5556.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/pizzaCutter.obj"
+dest_files=["res://.godot/imported/pizzaCutter.obj-5eed175ccbbe50bb28481c299f8b5556.mesh", "res://.godot/imported/pizzaCutter.obj-5eed175ccbbe50bb28481c299f8b5556.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

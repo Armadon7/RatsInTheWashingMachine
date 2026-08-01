@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bfvcue5fv6kgy"
+path="res://.godot/imported/chopstick.obj-d4de8d555ddcb8986c83ce5980e421cf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/chopstick.obj-d4de8d555ddcb8986c83ce5980e421cf.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/chopstick.obj"
+dest_files=["res://.godot/imported/chopstick.obj-d4de8d555ddcb8986c83ce5980e421cf.mesh", "res://.godot/imported/chopstick.obj-d4de8d555ddcb8986c83ce5980e421cf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

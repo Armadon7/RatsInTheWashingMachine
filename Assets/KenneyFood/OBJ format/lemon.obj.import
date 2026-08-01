@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2545jlhqy4jl"
+path="res://.godot/imported/lemon.obj-21040eac98192a6e6b627cf14c253b9a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/lemon.obj-21040eac98192a6e6b627cf14c253b9a.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/lemon.obj"
+dest_files=["res://.godot/imported/lemon.obj-21040eac98192a6e6b627cf14c253b9a.mesh", "res://.godot/imported/lemon.obj-21040eac98192a6e6b627cf14c253b9a.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

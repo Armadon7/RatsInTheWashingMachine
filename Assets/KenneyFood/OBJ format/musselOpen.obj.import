@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://csytf6vwfcqlu"
+path="res://.godot/imported/musselOpen.obj-6d66b8376e18a53eb295f035c9c41ecd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/musselOpen.obj-6d66b8376e18a53eb295f035c9c41ecd.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/musselOpen.obj"
+dest_files=["res://.godot/imported/musselOpen.obj-6d66b8376e18a53eb295f035c9c41ecd.mesh", "res://.godot/imported/musselOpen.obj-6d66b8376e18a53eb295f035c9c41ecd.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

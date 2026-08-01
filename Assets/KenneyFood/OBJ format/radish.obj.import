@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bvr4qrm67pxwn"
+path="res://.godot/imported/radish.obj-54f515a5febd368b69720f55b8d86cf2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/radish.obj-54f515a5febd368b69720f55b8d86cf2.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/radish.obj"
+dest_files=["res://.godot/imported/radish.obj-54f515a5febd368b69720f55b8d86cf2.mesh", "res://.godot/imported/radish.obj-54f515a5febd368b69720f55b8d86cf2.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

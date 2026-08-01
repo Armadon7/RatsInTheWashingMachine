@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dy1y184ha7l3y"
+path="res://.godot/imported/baconRaw.obj-130ba26d9aa55b32973161019f0987bd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/baconRaw.obj-130ba26d9aa55b32973161019f0987bd.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/baconRaw.obj"
+dest_files=["res://.godot/imported/baconRaw.obj-130ba26d9aa55b32973161019f0987bd.mesh", "res://.godot/imported/baconRaw.obj-130ba26d9aa55b32973161019f0987bd.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,26 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://dw01sp7s7uxi8"
+path="res://.godot/imported/TestScene3Scaledup.exr-e3e18c9945176a93352f39682273296c.ctexarray"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Levels/TestScene3Scaledup.exr"
+dest_files=["res://.godot/imported/TestScene3Scaledup.exr-e3e18c9945176a93352f39682273296c.ctexarray"]
+
+[params]
+
+compress/mode=3
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/channel_pack=1
+mipmaps/generate=false
+mipmaps/limit=-1
+slices/horizontal=1
+slices/vertical=3

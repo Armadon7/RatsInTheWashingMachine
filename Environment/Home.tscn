@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3 uid="uid://b7iwx8k3eubu5"]
+
+[ext_resource type="Script" path="res://Environment/HomeScript.gd" id="1_mb3cu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ypkby"]
+albedo_color = Color(0.768627, 0.419608, 1, 1)
+roughness = 0.76
+
+[sub_resource type="BoxMesh" id="BoxMesh_3e56v"]
+material = SubResource("StandardMaterial3D_ypkby")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4y4hg"]
+size = Vector3(2.06975, 2.03924, 1.91872)
+
+[node name="Home" type="Node3D"]
+script = ExtResource("1_mb3cu")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+mesh = SubResource("BoxMesh_3e56v")
+
+[node name="RigidBody3D" type="RigidBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+shape = SubResource("BoxShape3D_4y4hg")

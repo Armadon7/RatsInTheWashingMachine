@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bfr6k4kfrhs4u"
+path="res://.godot/imported/riceBall.obj-f314c1b691ef331ddaf78add54bb232c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/riceBall.obj-f314c1b691ef331ddaf78add54bb232c.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/riceBall.obj"
+dest_files=["res://.godot/imported/riceBall.obj-f314c1b691ef331ddaf78add54bb232c.mesh", "res://.godot/imported/riceBall.obj-f314c1b691ef331ddaf78add54bb232c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

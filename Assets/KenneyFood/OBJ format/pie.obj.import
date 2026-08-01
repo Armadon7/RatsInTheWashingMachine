@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cxdie7q1xpp0c"
+path="res://.godot/imported/pie.obj-09dc9d5389df2b4df29b3fc3981e0e11.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pie.obj-09dc9d5389df2b4df29b3fc3981e0e11.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/pie.obj"
+dest_files=["res://.godot/imported/pie.obj-09dc9d5389df2b4df29b3fc3981e0e11.mesh", "res://.godot/imported/pie.obj-09dc9d5389df2b4df29b3fc3981e0e11.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqu1y1krml3fo"
+path="res://.godot/imported/makiSalmon.obj-a655284f15512e934164e76a6a0623a3.mesh"
+
+[deps]
+
+files=["res://.godot/imported/makiSalmon.obj-a655284f15512e934164e76a6a0623a3.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/makiSalmon.obj"
+dest_files=["res://.godot/imported/makiSalmon.obj-a655284f15512e934164e76a6a0623a3.mesh", "res://.godot/imported/makiSalmon.obj-a655284f15512e934164e76a6a0623a3.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

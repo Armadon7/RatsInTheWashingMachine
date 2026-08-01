@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cjyybayb50e3"
+path="res://.godot/imported/cheeseSlicer.obj-1f05ec29e842ac77e7e648f07cf7e79a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cheeseSlicer.obj-1f05ec29e842ac77e7e648f07cf7e79a.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cheeseSlicer.obj"
+dest_files=["res://.godot/imported/cheeseSlicer.obj-1f05ec29e842ac77e7e648f07cf7e79a.mesh", "res://.godot/imported/cheeseSlicer.obj-1f05ec29e842ac77e7e648f07cf7e79a.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

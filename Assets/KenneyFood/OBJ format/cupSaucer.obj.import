@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://brkba0qd41eik"
+path="res://.godot/imported/cupSaucer.obj-b6c074ce439c00287f768dcef5024ff7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cupSaucer.obj-b6c074ce439c00287f768dcef5024ff7.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cupSaucer.obj"
+dest_files=["res://.godot/imported/cupSaucer.obj-b6c074ce439c00287f768dcef5024ff7.mesh", "res://.godot/imported/cupSaucer.obj-b6c074ce439c00287f768dcef5024ff7.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

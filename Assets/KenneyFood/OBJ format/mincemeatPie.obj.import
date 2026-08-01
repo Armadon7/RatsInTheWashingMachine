@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://42v3nvd0bf0q"
+path="res://.godot/imported/mincemeatPie.obj-8663864a0bb9dfed0313b49240b2ba9f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/mincemeatPie.obj-8663864a0bb9dfed0313b49240b2ba9f.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/mincemeatPie.obj"
+dest_files=["res://.godot/imported/mincemeatPie.obj-8663864a0bb9dfed0313b49240b2ba9f.mesh", "res://.godot/imported/mincemeatPie.obj-8663864a0bb9dfed0313b49240b2ba9f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

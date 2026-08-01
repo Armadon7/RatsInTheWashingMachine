@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwbv4me6c468m"
+path="res://.godot/imported/peanutButter.obj-0dbd8b40a4ccc64d4e6069a01e57371b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/peanutButter.obj-0dbd8b40a4ccc64d4e6069a01e57371b.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/peanutButter.obj"
+dest_files=["res://.godot/imported/peanutButter.obj-0dbd8b40a4ccc64d4e6069a01e57371b.mesh", "res://.godot/imported/peanutButter.obj-0dbd8b40a4ccc64d4e6069a01e57371b.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

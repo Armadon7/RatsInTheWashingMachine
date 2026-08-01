@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dd70jubg8a0he"
+path="res://.godot/imported/sushiEgg.obj-ce54b21feb6f15d1a2d9e8f081e44302.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sushiEgg.obj-ce54b21feb6f15d1a2d9e8f081e44302.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/sushiEgg.obj"
+dest_files=["res://.godot/imported/sushiEgg.obj-ce54b21feb6f15d1a2d9e8f081e44302.mesh", "res://.godot/imported/sushiEgg.obj-ce54b21feb6f15d1a2d9e8f081e44302.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

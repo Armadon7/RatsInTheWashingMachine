@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://biutffro4ncvb"
+path="res://.godot/imported/muffin.obj-96fbd4b060650e608f2baf751f5329c8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/muffin.obj-96fbd4b060650e608f2baf751f5329c8.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/muffin.obj"
+dest_files=["res://.godot/imported/muffin.obj-96fbd4b060650e608f2baf751f5329c8.mesh", "res://.godot/imported/muffin.obj-96fbd4b060650e608f2baf751f5329c8.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

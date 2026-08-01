@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cm60kf268voh3"
+path="res://.godot/imported/frikandelSpeciaal.obj-8500366fffee55d9f4323c51e59309bd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/frikandelSpeciaal.obj-8500366fffee55d9f4323c51e59309bd.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/frikandelSpeciaal.obj"
+dest_files=["res://.godot/imported/frikandelSpeciaal.obj-8500366fffee55d9f4323c51e59309bd.mesh", "res://.godot/imported/frikandelSpeciaal.obj-8500366fffee55d9f4323c51e59309bd.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

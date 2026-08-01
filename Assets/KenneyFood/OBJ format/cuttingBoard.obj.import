@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ccfxo02v1ace6"
+path="res://.godot/imported/cuttingBoard.obj-e2be139e0e116435714bdd2637478801.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cuttingBoard.obj-e2be139e0e116435714bdd2637478801.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cuttingBoard.obj"
+dest_files=["res://.godot/imported/cuttingBoard.obj-e2be139e0e116435714bdd2637478801.mesh", "res://.godot/imported/cuttingBoard.obj-e2be139e0e116435714bdd2637478801.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://7sghjokhbljc"
+path="res://.godot/imported/cupcake.obj-244c79df845e4badf7a9d3595dc9253b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cupcake.obj-244c79df845e4badf7a9d3595dc9253b.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cupcake.obj"
+dest_files=["res://.godot/imported/cupcake.obj-244c79df845e4badf7a9d3595dc9253b.mesh", "res://.godot/imported/cupcake.obj-244c79df845e4badf7a9d3595dc9253b.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

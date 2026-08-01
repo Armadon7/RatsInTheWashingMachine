@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b76yywmri42c5"
+path="res://.godot/imported/plateDeep.obj-c56354a55ca79b6d03d095674dcdc849.mesh"
+
+[deps]
+
+files=["res://.godot/imported/plateDeep.obj-c56354a55ca79b6d03d095674dcdc849.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/plateDeep.obj"
+dest_files=["res://.godot/imported/plateDeep.obj-c56354a55ca79b6d03d095674dcdc849.mesh", "res://.godot/imported/plateDeep.obj-c56354a55ca79b6d03d095674dcdc849.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

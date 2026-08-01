@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bxg2p45a1siu"
+path="res://.godot/imported/loafBaguette.obj-46002258888690ea2735116c523cbadd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/loafBaguette.obj-46002258888690ea2735116c523cbadd.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/loafBaguette.obj"
+dest_files=["res://.godot/imported/loafBaguette.obj-46002258888690ea2735116c523cbadd.mesh", "res://.godot/imported/loafBaguette.obj-46002258888690ea2735116c523cbadd.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

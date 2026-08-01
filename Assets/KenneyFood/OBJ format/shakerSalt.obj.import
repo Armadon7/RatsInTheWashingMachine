@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://buj7kspixn4ag"
+path="res://.godot/imported/shakerSalt.obj-d76f444c51f9b3fe2932732b7a23e3ae.mesh"
+
+[deps]
+
+files=["res://.godot/imported/shakerSalt.obj-d76f444c51f9b3fe2932732b7a23e3ae.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/shakerSalt.obj"
+dest_files=["res://.godot/imported/shakerSalt.obj-d76f444c51f9b3fe2932732b7a23e3ae.mesh", "res://.godot/imported/shakerSalt.obj-d76f444c51f9b3fe2932732b7a23e3ae.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

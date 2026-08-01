@@ -1,0 +1,154 @@
+[gd_scene load_steps=16 format=3 uid="uid://v1mk5f0fv038"]
+
+[ext_resource type="PackedScene" uid="uid://bka2r8hbpaaag" path="res://Environment/WashingMachineSolo.tscn" id="1_0j64n"]
+[ext_resource type="PackedScene" uid="uid://be83p6i6lq02b" path="res://Environment/FloorSolo.tscn" id="2_st4ib"]
+[ext_resource type="PackedScene" uid="uid://b62ccy0var78s" path="res://Player/Character/Rat1.tscn" id="3_pgpk5"]
+[ext_resource type="Script" path="res://Poetry/PoetryControllers/PoetryDisplayerScript.gd" id="4_nh7fi"]
+[ext_resource type="PackedScene" uid="uid://ds4i3i5h41503" path="res://Assets/LightScreens/Light Screen.glb" id="5_x5uct"]
+[ext_resource type="PackedScene" uid="uid://bo53sqc3it5rb" path="res://Poetry/PoetryObjects/ObjectInstanceController.tscn" id="6_ntwi4"]
+[ext_resource type="Script" path="res://Player/Character/SpringArmController.gd" id="6_qqs3p"]
+[ext_resource type="PackedScene" uid="uid://cu776muevju3m" path="res://Environment/QuickWall.tscn" id="7_dxx1r"]
+[ext_resource type="PackedScene" uid="uid://cprvl78bf6mwl" path="res://Assets/Grass/scene.gltf" id="8_wxw3u"]
+[ext_resource type="PackedScene" uid="uid://b7iwx8k3eubu5" path="res://Environment/Home.tscn" id="10_1voap"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p4s86"]
+sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+
+[sub_resource type="Sky" id="Sky_ppkwm"]
+sky_material = SubResource("ProceduralSkyMaterial_p4s86")
+
+[sub_resource type="Environment" id="Environment_pfx3k"]
+background_mode = 2
+sky = SubResource("Sky_ppkwm")
+tonemap_mode = 2
+glow_enabled = true
+fog_enabled = true
+fog_sun_scatter = 0.53
+fog_height_density = 2.6947
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_duapj"]
+blend_mode = 1
+albedo_color = Color(1, 0, 0.894118, 0.411765)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7xfs5"]
+material = SubResource("StandardMaterial3D_duapj")
+size = Vector3(2.317, 4.202, 2.359)
+
+[node name="Node3D" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_pfx3k")
+
+[node name="HolderNode_StaticObjects" type="Node3D" parent="."]
+
+[node name="HolderNode_LeftMachines" type="Node3D" parent="HolderNode_StaticObjects"]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="WashingMachineSolo" parent="HolderNode_StaticObjects/HolderNode_LeftMachines" instance=ExtResource("1_0j64n")]
+transform = Transform3D(-1.91236, -1.55359e-09, 0.585544, -0.0208948, 1.99873, -0.0682416, -0.585171, -0.0713688, -1.91115, -7.84894, 2.40556, 4.60049)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="HolderNode_StaticObjects/HolderNode_LeftMachines/WashingMachineSolo"]
+visible = false
+mesh = SubResource("BoxMesh_7xfs5")
+
+[node name="WashingMachineSolo2" parent="HolderNode_StaticObjects/HolderNode_LeftMachines" instance=ExtResource("1_0j64n")]
+transform = Transform3D(-1.98105, 0.258415, -0.0930201, 0.266163, 1.97345, -0.186133, 0.0677356, -0.196748, -1.98915, -2.33375, 3.20088, 7.47154)
+
+[node name="WashingMachineSolo3" parent="HolderNode_StaticObjects/HolderNode_LeftMachines" instance=ExtResource("1_0j64n")]
+transform = Transform3D(-1.9892, 0, 0.207529, -0.034145, 1.97274, -0.327286, -0.204701, -0.329062, -1.96209, 2.22554, 2.3555, 5.17539)
+
+[node name="WashingMachineSolo4" parent="HolderNode_StaticObjects/HolderNode_LeftMachines" instance=ExtResource("1_0j64n")]
+transform = Transform3D(-1.90305, 0, -0.615145, 0.192346, 1.89972, -0.595051, 0.5843, -0.625366, -1.80763, 7.37137, 1.14275, 9.01777)
+
+[node name="HolderNode_RightMachines2" type="Node3D" parent="HolderNode_StaticObjects"]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+
+[node name="WashingMachineSolo" parent="HolderNode_StaticObjects/HolderNode_RightMachines2" instance=ExtResource("1_0j64n")]
+transform = Transform3D(1.6724, -1.03149, 0.372967, 1.08604, 1.46203, -0.826425, 0.153581, 0.893586, 1.78267, 7.28792, 4.04413, -4.53303)
+
+[node name="WashingMachineSolo2" parent="HolderNode_StaticObjects/HolderNode_RightMachines2" instance=ExtResource("1_0j64n")]
+transform = Transform3D(1.93799, 0, -0.494167, -0.085327, 1.96996, -0.334629, 0.486745, 0.345337, 1.90888, 13.1689, 2.58363, -4.71166)
+
+[node name="WashingMachineSolo3" parent="HolderNode_StaticObjects/HolderNode_RightMachines2" instance=ExtResource("1_0j64n")]
+transform = Transform3D(1.97367, -0.0774732, 0.314047, 0.0765107, 1.9985, 0.0121742, -0.314282, 0, 1.97515, 0.988654, 2.21819, -4.8754)
+
+[node name="WashingMachineSolo4" parent="HolderNode_StaticObjects/HolderNode_RightMachines2" instance=ExtResource("1_0j64n")]
+transform = Transform3D(1.47194, 0.652505, -1.18644, -0.266648, 1.85782, 0.690935, 1.32751, -0.350327, 1.4543, -6.75775, 2.81553, -5.04836)
+
+[node name="FloorSolo" parent="HolderNode_StaticObjects" instance=ExtResource("2_st4ib")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+
+[node name="WallHolder" type="Node3D" parent="HolderNode_StaticObjects"]
+
+[node name="Wall1" parent="HolderNode_StaticObjects/WallHolder" instance=ExtResource("7_dxx1r")]
+transform = Transform3D(-3.98335, 0, -0.364616, 0, 4, 0, 0.364616, 0, -3.98335, 0, 13.6502, 60.0431)
+
+[node name="Wall2" parent="HolderNode_StaticObjects/WallHolder" instance=ExtResource("7_dxx1r")]
+transform = Transform3D(-0.195187, -0.0209439, 3.99518, -0.00102201, 3.99995, 0.0209189, -3.99524, 0, -0.19519, -63.8996, 10.31, 5.24393)
+
+[node name="Wall3" parent="HolderNode_StaticObjects/WallHolder" instance=ExtResource("7_dxx1r")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 20.2362, -50.3204)
+
+[node name="GrassHolder" type="Node3D" parent="HolderNode_StaticObjects"]
+
+[node name="Grass" parent="HolderNode_StaticObjects/GrassHolder" instance=ExtResource("8_wxw3u")]
+transform = Transform3D(0.0484836, 0, 0.0122205, 0, 0.05, 0, -0.0122205, 0, 0.0484836, -17.0409, 0, 16.9689)
+
+[node name="Grass2" parent="HolderNode_StaticObjects/GrassHolder" instance=ExtResource("8_wxw3u")]
+transform = Transform3D(-0.0371549, 0, -0.0334591, 0, 0.05, 0, 0.0334591, 0, -0.0371549, -4.39328, 0, -0.684341)
+
+[node name="Grass3" parent="HolderNode_StaticObjects/GrassHolder" instance=ExtResource("8_wxw3u")]
+transform = Transform3D(0.0207974, 0, 0.0454694, 0, 0.05, 0, -0.0454694, 0, 0.0207974, 35.9624, 0, 18.3267)
+
+[node name="Grass4" parent="HolderNode_StaticObjects/GrassHolder" instance=ExtResource("8_wxw3u")]
+transform = Transform3D(-0.0347906, 0, 0.0359112, 0, 0.05, 0, -0.0359112, 0, -0.0347906, 24.3726, -1.10235, -13.4067)
+
+[node name="HolderNode_Player" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.629, 0, 0)
+
+[node name="Rat1" parent="HolderNode_Player" instance=ExtResource("3_pgpk5")]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="HolderNode_Player/Rat1"]
+transform = Transform3D(1, 0, 0, 0, 0.914558, 0.404455, 0, -0.404455, 0.914558, 0, 2.47638, 0)
+spring_length = 4.0
+margin = 0.2
+script = ExtResource("6_qqs3p")
+
+[node name="Camera3D" type="Camera3D" parent="HolderNode_Player/Rat1/SpringArm3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.19897, 4.89898)
+current = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-0.350707, -0.358284, 0.865238, 0.00966062, 0.922487, 0.385906, -0.936435, 0.143699, -0.320061, 43.986, 16.694, 0.311)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 1.43222, 45.8577, 0)
+light_color = Color(0.858824, 0.796078, 0.662745, 1)
+light_energy = 6.333
+light_bake_mode = 1
+shadow_enabled = true
+directional_shadow_mode = 0
+
+[node name="MenuController" type="Control" parent="."]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_nh7fi")
+
+[node name="Light Screen" parent="." instance=ExtResource("5_x5uct")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 0, 29.4482, 0)
+
+[node name="ObjectInstanceController" parent="." instance=ExtResource("6_ntwi4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.574, 0.5, 0)
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.6671, 0)
+size = Vector3(103.992, 29.932, 112.373)
+
+[node name="Home" parent="." instance=ExtResource("10_1voap")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.0202, 1.10977, 9.68285)

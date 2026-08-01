@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dgnfr4is4g8ml"
+path="res://.godot/imported/skewer.obj-efb21ab57cea47089b28c415de466261.mesh"
+
+[deps]
+
+files=["res://.godot/imported/skewer.obj-efb21ab57cea47089b28c415de466261.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/skewer.obj"
+dest_files=["res://.godot/imported/skewer.obj-efb21ab57cea47089b28c415de466261.mesh", "res://.godot/imported/skewer.obj-efb21ab57cea47089b28c415de466261.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://diy7hhky7qw1o"
+path="res://.godot/imported/cornDog.obj-65aa7221c61fe8700b7440606ad559c4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cornDog.obj-65aa7221c61fe8700b7440606ad559c4.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cornDog.obj"
+dest_files=["res://.godot/imported/cornDog.obj-65aa7221c61fe8700b7440606ad559c4.mesh", "res://.godot/imported/cornDog.obj-65aa7221c61fe8700b7440606ad559c4.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

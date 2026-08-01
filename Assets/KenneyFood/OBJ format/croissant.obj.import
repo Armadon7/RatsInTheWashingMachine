@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bud7xhoxrjco3"
+path="res://.godot/imported/croissant.obj-0153188bc7f415617686366bc7f627d6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/croissant.obj-0153188bc7f415617686366bc7f627d6.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/croissant.obj"
+dest_files=["res://.godot/imported/croissant.obj-0153188bc7f415617686366bc7f627d6.mesh", "res://.godot/imported/croissant.obj-0153188bc7f415617686366bc7f627d6.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

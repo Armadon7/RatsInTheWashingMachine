@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d4n3qbpk84wt4"
+path="res://.godot/imported/potStewLid.obj-d34b1d5d749ff3c42baaf89fd4e1b68e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/potStewLid.obj-d34b1d5d749ff3c42baaf89fd4e1b68e.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/potStewLid.obj"
+dest_files=["res://.godot/imported/potStewLid.obj-d34b1d5d749ff3c42baaf89fd4e1b68e.mesh", "res://.godot/imported/potStewLid.obj-d34b1d5d749ff3c42baaf89fd4e1b68e.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

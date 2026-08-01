@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dp56ooab1pdmk"
+path="res://.godot/imported/soda.obj-572147d645dbe11cbaf7970a01465185.mesh"
+
+[deps]
+
+files=["res://.godot/imported/soda.obj-572147d645dbe11cbaf7970a01465185.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/soda.obj"
+dest_files=["res://.godot/imported/soda.obj-572147d645dbe11cbaf7970a01465185.mesh", "res://.godot/imported/soda.obj-572147d645dbe11cbaf7970a01465185.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

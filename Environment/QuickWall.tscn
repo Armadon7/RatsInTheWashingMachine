@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://cu776muevju3m"]
+
+[ext_resource type="Texture2D" uid="uid://k3hc2kebgjqe" path="res://Assets/Backgrounds/Graveyard-pexels-pixabay-460617.jpg" id="1_jl1bv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_updmd"]
+albedo_texture = ExtResource("1_jl1bv")
+
+[sub_resource type="QuadMesh" id="QuadMesh_my6fs"]
+material = SubResource("StandardMaterial3D_updmd")
+size = Vector2(32, 18)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_38k52"]
+resource_local_to_scene = true
+size = Vector3(32.01, 18.01, 0.001)
+
+[node name="QuickWall" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = SubResource("QuadMesh_my6fs")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_38k52")

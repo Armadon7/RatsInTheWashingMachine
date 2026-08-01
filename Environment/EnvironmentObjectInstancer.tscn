@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cvgu1gmrnnmty"]
+
+[ext_resource type="Script" path="res://Environment/EnvironmentInstancerScript.gd" id="1_dh2xg"]
+
+[node name="EnvironmentObjectInstancer" type="Node3D"]
+transform = Transform3D(10, 0, 0, 0, -4.37114e-07, -10, 0, 10, -4.37114e-07, 0, 0, 0)
+script = ExtResource("1_dh2xg")

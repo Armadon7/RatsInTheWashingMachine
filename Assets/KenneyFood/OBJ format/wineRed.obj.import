@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://8l34gcpfhoiv"
+path="res://.godot/imported/wineRed.obj-3276a3de81d0c5eec1ff9651378bd013.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wineRed.obj-3276a3de81d0c5eec1ff9651378bd013.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/wineRed.obj"
+dest_files=["res://.godot/imported/wineRed.obj-3276a3de81d0c5eec1ff9651378bd013.mesh", "res://.godot/imported/wineRed.obj-3276a3de81d0c5eec1ff9651378bd013.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

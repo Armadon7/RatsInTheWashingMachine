@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cdyab7aaq7fji"
+path="res://.godot/imported/tajine.obj-049d0f25ee54cbb0851a1b76f982194f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tajine.obj-049d0f25ee54cbb0851a1b76f982194f.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/tajine.obj"
+dest_files=["res://.godot/imported/tajine.obj-049d0f25ee54cbb0851a1b76f982194f.mesh", "res://.godot/imported/tajine.obj-049d0f25ee54cbb0851a1b76f982194f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

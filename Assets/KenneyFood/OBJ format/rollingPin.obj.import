@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://y5iw8egp37sd"
+path="res://.godot/imported/rollingPin.obj-e7b01041ab97a635d861fd537b8b8904.mesh"
+
+[deps]
+
+files=["res://.godot/imported/rollingPin.obj-e7b01041ab97a635d861fd537b8b8904.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/rollingPin.obj"
+dest_files=["res://.godot/imported/rollingPin.obj-e7b01041ab97a635d861fd537b8b8904.mesh", "res://.godot/imported/rollingPin.obj-e7b01041ab97a635d861fd537b8b8904.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

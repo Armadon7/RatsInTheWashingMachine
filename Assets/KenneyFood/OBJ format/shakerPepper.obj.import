@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dv1b7nitqpywa"
+path="res://.godot/imported/shakerPepper.obj-199ebdeef7829ba528bca60cf0e9dae1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/shakerPepper.obj-199ebdeef7829ba528bca60cf0e9dae1.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/shakerPepper.obj"
+dest_files=["res://.godot/imported/shakerPepper.obj-199ebdeef7829ba528bca60cf0e9dae1.mesh", "res://.godot/imported/shakerPepper.obj-199ebdeef7829ba528bca60cf0e9dae1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,22 @@
+[gd_scene load_steps=7 format=3 uid="uid://cexps6w4e8u0u"]
+
+[ext_resource type="PackedScene" uid="uid://cc5jybc4lb1da" path="res://Globe.blend" id="1_x2ii8"]
+[ext_resource type="Texture2D" uid="uid://cb8nanqjd75ht" path="res://Assets/Globe/Globe_grass1-albedo3.png" id="2_iktn7"]
+[ext_resource type="Texture2D" uid="uid://dfuno1mcxpssa" path="res://Assets/Globe/Globe_grass1-normal1-ogl.png" id="3_exm22"]
+[ext_resource type="Texture2D" uid="uid://cyef6yfirtmuq" path="res://Assets/Globe/Globe_grass1-rough.png" id="4_iu7n6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_evk6s"]
+albedo_texture = ExtResource("2_iktn7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_53do5"]
+albedo_texture = ExtResource("2_iktn7")
+roughness_texture = ExtResource("4_iu7n6")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("3_exm22")
+
+[node name="Globe" instance=ExtResource("1_x2ii8")]
+
+[node name="Sphere" parent="." index="2"]
+material_override = SubResource("StandardMaterial3D_evk6s")
+surface_material_override/0 = SubResource("StandardMaterial3D_53do5")

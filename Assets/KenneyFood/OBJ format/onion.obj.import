@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c67ieehfry7sk"
+path="res://.godot/imported/onion.obj-bbf4cf1a2b9003b7420079aa7e0b7a13.mesh"
+
+[deps]
+
+files=["res://.godot/imported/onion.obj-bbf4cf1a2b9003b7420079aa7e0b7a13.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/onion.obj"
+dest_files=["res://.godot/imported/onion.obj-bbf4cf1a2b9003b7420079aa7e0b7a13.mesh", "res://.godot/imported/onion.obj-bbf4cf1a2b9003b7420079aa7e0b7a13.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

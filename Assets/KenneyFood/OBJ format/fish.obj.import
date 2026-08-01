@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c8qw0pa2g7iqe"
+path="res://.godot/imported/fish.obj-9242cc67aa17b3573999596a560ed637.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fish.obj-9242cc67aa17b3573999596a560ed637.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/fish.obj"
+dest_files=["res://.godot/imported/fish.obj-9242cc67aa17b3573999596a560ed637.mesh", "res://.godot/imported/fish.obj-9242cc67aa17b3573999596a560ed637.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dicdfvbpxo23o"
+path="res://.godot/imported/burgerCheeseDouble.obj-b6b208aff3375a7498bccdde5f0318dd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/burgerCheeseDouble.obj-b6b208aff3375a7498bccdde5f0318dd.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/burgerCheeseDouble.obj"
+dest_files=["res://.godot/imported/burgerCheeseDouble.obj-b6b208aff3375a7498bccdde5f0318dd.mesh", "res://.godot/imported/burgerCheeseDouble.obj-b6b208aff3375a7498bccdde5f0318dd.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bqe3tdm3e6rvj"
+path="res://.godot/imported/dimSum.obj-745c041a4fe05901944bf3461d21ac17.mesh"
+
+[deps]
+
+files=["res://.godot/imported/dimSum.obj-745c041a4fe05901944bf3461d21ac17.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/dimSum.obj"
+dest_files=["res://.godot/imported/dimSum.obj-745c041a4fe05901944bf3461d21ac17.mesh", "res://.godot/imported/dimSum.obj-745c041a4fe05901944bf3461d21ac17.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

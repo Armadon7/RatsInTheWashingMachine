@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://d172aanmua4wc"]
+
+[ext_resource type="Shader" uid="uid://dg2tdyonytlii" path="res://SpecialEffects/DoughnutEffectShader.tres" id="1_3gwg8"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_mlosy"]
+resource_local_to_scene = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qcw56"]
+render_priority = 2
+shader = ExtResource("1_3gwg8")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 0, 0, 0)
+mesh = SubResource("TorusMesh_mlosy")
+surface_material_override/0 = SubResource("ShaderMaterial_qcw56")

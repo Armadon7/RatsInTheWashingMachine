@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cksir2pjfyra4"
+path="res://.godot/imported/cheeseCut.obj-0b25d133c820e8dca2d201d8fa66cdbc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cheeseCut.obj-0b25d133c820e8dca2d201d8fa66cdbc.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cheeseCut.obj"
+dest_files=["res://.godot/imported/cheeseCut.obj-0b25d133c820e8dca2d201d8fa66cdbc.mesh", "res://.godot/imported/cheeseCut.obj-0b25d133c820e8dca2d201d8fa66cdbc.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

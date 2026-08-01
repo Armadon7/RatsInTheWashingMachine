@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ylhcjnyy26lj"
+path="res://.godot/imported/meatCooked.obj-30ecf2e7fb2f2bde6766813b9c3c2d4c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/meatCooked.obj-30ecf2e7fb2f2bde6766813b9c3c2d4c.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/meatCooked.obj"
+dest_files=["res://.godot/imported/meatCooked.obj-30ecf2e7fb2f2bde6766813b9c3c2d4c.mesh", "res://.godot/imported/meatCooked.obj-30ecf2e7fb2f2bde6766813b9c3c2d4c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

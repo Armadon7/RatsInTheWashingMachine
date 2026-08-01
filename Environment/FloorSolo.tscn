@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://be83p6i6lq02b"]
+
+[ext_resource type="PackedScene" uid="uid://cr400ph4i7io0" path="res://Assets/Floor/scene.gltf" id="1_tjsuo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jyttt"]
+resource_local_to_scene = true
+size = Vector3(6, 0.001, 6)
+
+[node name="FloorSolo" type="Node3D"]
+
+[node name="FloorFromAssetsFolder" parent="." instance=ExtResource("1_tjsuo")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="FloorFromAssetsFolder"]
+
+[node name="CollisionShape3D OLD FLOOR SHAPE" type="CollisionShape3D" parent="FloorFromAssetsFolder/StaticBody3D"]
+shape = SubResource("BoxShape3D_jyttt")

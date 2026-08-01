@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bqerekvtn8s1h"
+path="res://.godot/imported/gingerBread.obj-0483341dfdfae2c5309c5878674e9e5b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/gingerBread.obj-0483341dfdfae2c5309c5878674e9e5b.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/gingerBread.obj"
+dest_files=["res://.godot/imported/gingerBread.obj-0483341dfdfae2c5309c5878674e9e5b.mesh", "res://.godot/imported/gingerBread.obj-0483341dfdfae2c5309c5878674e9e5b.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

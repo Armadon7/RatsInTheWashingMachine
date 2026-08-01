@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cu4j4p0jitdve"
+path="res://.godot/imported/cookingSpatula.obj-1f647bb110fbf6b81bb7b4b7b7ed5253.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cookingSpatula.obj-1f647bb110fbf6b81bb7b4b7b7ed5253.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cookingSpatula.obj"
+dest_files=["res://.godot/imported/cookingSpatula.obj-1f647bb110fbf6b81bb7b4b7b7ed5253.mesh", "res://.godot/imported/cookingSpatula.obj-1f647bb110fbf6b81bb7b4b7b7ed5253.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

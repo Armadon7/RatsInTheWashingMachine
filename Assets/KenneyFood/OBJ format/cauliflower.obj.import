@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dx3lnwwl42nf"
+path="res://.godot/imported/cauliflower.obj-26b825b7401d0df813372c8ebffaa447.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cauliflower.obj-26b825b7401d0df813372c8ebffaa447.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cauliflower.obj"
+dest_files=["res://.godot/imported/cauliflower.obj-26b825b7401d0df813372c8ebffaa447.mesh", "res://.godot/imported/cauliflower.obj-26b825b7401d0df813372c8ebffaa447.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

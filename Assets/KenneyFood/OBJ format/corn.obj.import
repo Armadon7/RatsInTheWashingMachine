@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dx64j3hk6wsik"
+path="res://.godot/imported/corn.obj-a9d41e91fd0bd740801ac09dfb31b0a1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/corn.obj-a9d41e91fd0bd740801ac09dfb31b0a1.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/corn.obj"
+dest_files=["res://.godot/imported/corn.obj-a9d41e91fd0bd740801ac09dfb31b0a1.mesh", "res://.godot/imported/corn.obj-a9d41e91fd0bd740801ac09dfb31b0a1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

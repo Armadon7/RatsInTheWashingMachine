@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cs4tw0luat0mh"
+path="res://.godot/imported/cookie.obj-2cab6a1b04833e21a79ab04661e05b6f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cookie.obj-2cab6a1b04833e21a79ab04661e05b6f.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cookie.obj"
+dest_files=["res://.godot/imported/cookie.obj-2cab6a1b04833e21a79ab04661e05b6f.mesh", "res://.godot/imported/cookie.obj-2cab6a1b04833e21a79ab04661e05b6f.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

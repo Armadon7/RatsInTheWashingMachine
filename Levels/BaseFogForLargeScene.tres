@@ -1,0 +1,23 @@
+[gd_resource type="Environment" load_steps=3 format=3 uid="uid://lo73r7eltyo7"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_p4s86"]
+sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+ground_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
+
+[sub_resource type="Sky" id="Sky_ppkwm"]
+sky_material = SubResource("ProceduralSkyMaterial_p4s86")
+
+[resource]
+background_mode = 2
+sky = SubResource("Sky_ppkwm")
+ambient_light_sky_contribution = 0.33
+tonemap_mode = 2
+glow_enabled = true
+fog_enabled = true
+fog_sun_scatter = 0.53
+fog_height_density = 2.6947
+volumetric_fog_density = 0.0001
+volumetric_fog_emission_energy = 10000.0
+adjustment_enabled = true
+adjustment_contrast = 1.4
+adjustment_saturation = 1.5

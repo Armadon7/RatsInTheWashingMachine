@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cl1ihngykbhvu"
+path="res://.godot/imported/iceCreamScoop.obj-52ddea66a6c905ff434939beb01dd3bf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/iceCreamScoop.obj-52ddea66a6c905ff434939beb01dd3bf.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/iceCreamScoop.obj"
+dest_files=["res://.godot/imported/iceCreamScoop.obj-52ddea66a6c905ff434939beb01dd3bf.mesh", "res://.godot/imported/iceCreamScoop.obj-52ddea66a6c905ff434939beb01dd3bf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

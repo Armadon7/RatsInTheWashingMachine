@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b4ad78hsm6nmk"
+path="res://.godot/imported/fries.obj-3a0b83be756722e48d4b577886ed6ba8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fries.obj-3a0b83be756722e48d4b577886ed6ba8.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/fries.obj"
+dest_files=["res://.godot/imported/fries.obj-3a0b83be756722e48d4b577886ed6ba8.mesh", "res://.godot/imported/fries.obj-3a0b83be756722e48d4b577886ed6ba8.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

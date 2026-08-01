@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://baju7r774ovn2"]
+
+[ext_resource type="Script" path="res://Poetry/PoetryObjects/FoodInstancerScript.gd" id="1_l4hrg"]
+[ext_resource type="PackedScene" uid="uid://c8cflpvjpst0a" path="res://Environment/HighlighterController.tscn" id="2_6ycml"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lbul1"]
+
+[node name="FoodInstancer" type="Node3D"]
+script = ExtResource("1_l4hrg")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+shape = SubResource("BoxShape3D_lbul1")
+
+[node name="HighlighterController" parent="." instance=ExtResource("2_6ycml")]

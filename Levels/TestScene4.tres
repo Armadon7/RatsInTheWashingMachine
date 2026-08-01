@@ -1,0 +1,7 @@
+[gd_resource type="VisualShader" format=3 uid="uid://c4a5h7d3e4rp"]
+
+[resource]
+code = "shader_type spatial;
+
+
+"

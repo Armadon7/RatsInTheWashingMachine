@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bf7cphgrdjwlq"
+path="res://.godot/imported/bowlBroth.obj-003cea1175a32ac27f598d61f75a2c37.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bowlBroth.obj-003cea1175a32ac27f598d61f75a2c37.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/bowlBroth.obj"
+dest_files=["res://.godot/imported/bowlBroth.obj-003cea1175a32ac27f598d61f75a2c37.mesh", "res://.godot/imported/bowlBroth.obj-003cea1175a32ac27f598d61f75a2c37.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b7oa44pxh7h8"
+path="res://.godot/imported/sausageHalf.obj-9c3a7de011cef1c60e8d34d0f3a761a5.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sausageHalf.obj-9c3a7de011cef1c60e8d34d0f3a761a5.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/sausageHalf.obj"
+dest_files=["res://.godot/imported/sausageHalf.obj-9c3a7de011cef1c60e8d34d0f3a761a5.mesh", "res://.godot/imported/sausageHalf.obj-9c3a7de011cef1c60e8d34d0f3a761a5.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

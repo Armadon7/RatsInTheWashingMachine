@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://de2ujoqj66n4h"
+path="res://.godot/imported/utensilFork.obj-0aaf710255d3ee0f27d287b7ed7d84ee.mesh"
+
+[deps]
+
+files=["res://.godot/imported/utensilFork.obj-0aaf710255d3ee0f27d287b7ed7d84ee.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/utensilFork.obj"
+dest_files=["res://.godot/imported/utensilFork.obj-0aaf710255d3ee0f27d287b7ed7d84ee.mesh", "res://.godot/imported/utensilFork.obj-0aaf710255d3ee0f27d287b7ed7d84ee.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

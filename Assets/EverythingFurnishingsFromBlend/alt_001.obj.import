@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b8s764nbweo5g"
+path="res://.godot/imported/alt_001.obj-f1e7e3f31db2c0ddb6a0433f0f4e66be.mesh"
+
+[deps]
+
+files=["res://.godot/imported/alt_001.obj-f1e7e3f31db2c0ddb6a0433f0f4e66be.mesh"]
+
+source_file="res://Assets/EverythingFurnishingsFromBlend/alt_001.obj"
+dest_files=["res://.godot/imported/alt_001.obj-f1e7e3f31db2c0ddb6a0433f0f4e66be.mesh", "res://.godot/imported/alt_001.obj-f1e7e3f31db2c0ddb6a0433f0f4e66be.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c0u5bg5mqiyiq"
+path="res://.godot/imported/banana.obj-ff63982f4dcd97a877cc388bf00ce209.mesh"
+
+[deps]
+
+files=["res://.godot/imported/banana.obj-ff63982f4dcd97a877cc388bf00ce209.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/banana.obj"
+dest_files=["res://.godot/imported/banana.obj-ff63982f4dcd97a877cc388bf00ce209.mesh", "res://.godot/imported/banana.obj-ff63982f4dcd97a877cc388bf00ce209.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

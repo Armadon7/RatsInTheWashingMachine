@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://djlcb2d5di87s"
+path="res://.godot/imported/pearHalf.obj-d436825dbb2fb1873cf1985628a85217.mesh"
+
+[deps]
+
+files=["res://.godot/imported/pearHalf.obj-d436825dbb2fb1873cf1985628a85217.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/pearHalf.obj"
+dest_files=["res://.godot/imported/pearHalf.obj-d436825dbb2fb1873cf1985628a85217.mesh", "res://.godot/imported/pearHalf.obj-d436825dbb2fb1873cf1985628a85217.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

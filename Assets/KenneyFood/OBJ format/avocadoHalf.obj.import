@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d07h1x7ggwhlm"
+path="res://.godot/imported/avocadoHalf.obj-644512c033d3c70af323d2a02d9463d7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/avocadoHalf.obj-644512c033d3c70af323d2a02d9463d7.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/avocadoHalf.obj"
+dest_files=["res://.godot/imported/avocadoHalf.obj-644512c033d3c70af323d2a02d9463d7.mesh", "res://.godot/imported/avocadoHalf.obj-644512c033d3c70af323d2a02d9463d7.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

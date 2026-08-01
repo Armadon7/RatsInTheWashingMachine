@@ -1,0 +1,142 @@
+[gd_scene load_steps=17 format=3 uid="uid://cf75v4db0acub"]
+
+[ext_resource type="PackedScene" uid="uid://b62ccy0var78s" path="res://Player/Character/Rat1.tscn" id="2_3fixy"]
+[ext_resource type="Texture2D" uid="uid://dfuno1mcxpssa" path="res://Assets/Globe/Globe_grass1-normal1-ogl.png" id="2_xxhxf"]
+[ext_resource type="Texture2D" uid="uid://cyef6yfirtmuq" path="res://Assets/Globe/Globe_grass1-rough.png" id="3_g6e06"]
+[ext_resource type="PackedScene" uid="uid://uoy27y4wkk31" path="res://Assets/WashingMachine/scene.gltf" id="4_lg3vi"]
+[ext_resource type="Texture2D" uid="uid://cb8nanqjd75ht" path="res://Assets/Globe/Globe_grass1-albedo3.png" id="4_nr2gb"]
+[ext_resource type="Script" path="res://Player/Character/PlayerControlScriptForBouncyLevel.gd" id="5_pnagd"]
+[ext_resource type="Environment" uid="uid://c25sm2csgljyi" path="res://TrippyWorldEnvironment.tres" id="6_y0if0"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_smon0"]
+albedo_texture = ExtResource("4_nr2gb")
+
+[sub_resource type="SphereMesh" id="SphereMesh_o2jjc"]
+radius = 7.0
+height = 14.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0jbh5"]
+albedo_texture = ExtResource("4_nr2gb")
+roughness_texture = ExtResource("3_g6e06")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("2_xxhxf")
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_41mxh"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_f7w4g"]
+radius = 7.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_2brlg"]
+radius = 8.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_kd3ns"]
+radius = 7.0
+
+[sub_resource type="GDScript" id="GDScript_k7cr5"]
+script/source = "extends SpringArm3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+#	add_excluded_object(get_parent_node_3d())
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	pass
+"
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bhhye"]
+
+[node name="WorldWhereYoureGiant" type="Node3D"]
+
+[node name="GlobeHolder" type="Node3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlobeHolder"]
+material_override = SubResource("StandardMaterial3D_smon0")
+mesh = SubResource("SphereMesh_o2jjc")
+surface_material_override/0 = SubResource("StandardMaterial3D_0jbh5")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="GlobeHolder"]
+physics_material_override = SubResource("PhysicsMaterial_41mxh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder/StaticBody3D2"]
+shape = SubResource("SphereShape3D_f7w4g")
+
+[node name="Area3D" type="Area3D" parent="GlobeHolder"]
+gravity_space_override = 3
+gravity_point = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder/Area3D"]
+shape = SubResource("SphereShape3D_2brlg")
+
+[node name="GlobeHolder2" type="Node3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 15.994, -28.0971)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="GlobeHolder2"]
+material_override = SubResource("StandardMaterial3D_smon0")
+mesh = SubResource("SphereMesh_o2jjc")
+surface_material_override/0 = SubResource("StandardMaterial3D_0jbh5")
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="GlobeHolder2"]
+physics_material_override = SubResource("PhysicsMaterial_41mxh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder2/StaticBody3D2"]
+shape = SubResource("SphereShape3D_kd3ns")
+
+[node name="Area3D" type="Area3D" parent="GlobeHolder2"]
+gravity_space_override = 3
+gravity_point = true
+gravity_point_center = Vector3(0, 0, 0)
+gravity_direction = Vector3(0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder2/Area3D"]
+shape = SubResource("SphereShape3D_2brlg")
+
+[node name="HolderNode_Player" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 15.9836, -0.0133924)
+
+[node name="Rat1" parent="HolderNode_Player" instance=ExtResource("2_3fixy")]
+script = ExtResource("5_pnagd")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="HolderNode_Player/Rat1"]
+transform = Transform3D(1, 0, 0, 0, 0.914558, 0.404455, 0, -0.404455, 0.914558, 0, 2.47638, 0)
+spring_length = 4.0
+margin = 0.2
+script = SubResource("GDScript_k7cr5")
+
+[node name="Camera3D" type="Camera3D" parent="HolderNode_Player/Rat1/SpringArm3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.19897, 4.89898)
+current = true
+
+[node name="Camera3D2" type="Camera3D" parent="HolderNode_Player/Rat1/SpringArm3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("6_y0if0")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 1.43222, 103.858, 0)
+light_color = Color(0.858824, 0.796078, 0.662745, 1)
+light_energy = 6.333
+light_bake_mode = 1
+shadow_enabled = true
+directional_shadow_mode = 0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-0.5, 0, 0.866025, 0, 1, 0, -0.866025, 0, -0.5, 21, 12.831, -1)
+
+[node name="scene" parent="." instance=ExtResource("4_lg3vi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.18314, -126.829)
+
+[node name="RigidBody3D" type="RigidBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.30335, 18.1214, 0.406612)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D"]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)
+shape = SubResource("SphereShape3D_bhhye")
+
+[node name="CSGSphere3D" type="CSGSphere3D" parent="RigidBody3D"]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0)

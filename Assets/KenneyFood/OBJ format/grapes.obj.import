@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cmcfn50t7q83h"
+path="res://.godot/imported/grapes.obj-7d6c8b348af0cdeea46eb6652d2e8549.mesh"
+
+[deps]
+
+files=["res://.godot/imported/grapes.obj-7d6c8b348af0cdeea46eb6652d2e8549.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/grapes.obj"
+dest_files=["res://.godot/imported/grapes.obj-7d6c8b348af0cdeea46eb6652d2e8549.mesh", "res://.godot/imported/grapes.obj-7d6c8b348af0cdeea46eb6652d2e8549.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

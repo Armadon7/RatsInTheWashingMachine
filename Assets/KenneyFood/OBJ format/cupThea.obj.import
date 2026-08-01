@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ban1uc013auud"
+path="res://.godot/imported/cupThea.obj-f81ddb683051d73b588e396e679d81e1.mesh"
+
+[deps]
+
+files=["res://.godot/imported/cupThea.obj-f81ddb683051d73b588e396e679d81e1.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/cupThea.obj"
+dest_files=["res://.godot/imported/cupThea.obj-f81ddb683051d73b588e396e679d81e1.mesh", "res://.godot/imported/cupThea.obj-f81ddb683051d73b588e396e679d81e1.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

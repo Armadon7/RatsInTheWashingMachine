@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://cwjr13ybi5ajm"]
+
+[ext_resource type="PackedScene" uid="uid://dal2ls44qm2xm" path="res://Assets/Rats/GreyRat.tscn" id="1_hg0lr"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_mkojk"]
+
+[node name="F1ControllsAndMenuScene" type="Node3D"]
+
+[node name="ShadowCatcherBack" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.267, 0)
+mesh = SubResource("QuadMesh_mkojk")
+
+[node name="ShadowCatcherBack2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, -0.0821049, 0)
+mesh = SubResource("QuadMesh_mkojk")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 0.917895, 1)
+shadow_enabled = true
+
+[node name="GreyRat" parent="." instance=ExtResource("1_hg0lr")]
+transform = Transform3D(-0.953769, -0.0299734, -0.299041, -0.0314108, 0.999507, 0, 0.298893, 0.0093931, -0.95424, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.162, 1.832)

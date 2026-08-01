@@ -1,0 +1,162 @@
+[gd_scene load_steps=15 format=3 uid="uid://d20u4wapej53l"]
+
+[ext_resource type="FontFile" uid="uid://dvdm7llpvram3" path="res://TextPopUps/Fonts/toilet_tag.ttf" id="1_7xr5i"]
+[ext_resource type="PackedScene" uid="uid://bka2r8hbpaaag" path="res://Environment/WashingMachineSolo.tscn" id="2_7sbs1"]
+[ext_resource type="Material" uid="uid://ec17x53s0ncb" path="res://Levels/OpeningSceneTeal.tres" id="2_v4bcu"]
+[ext_resource type="PackedScene" uid="uid://dal2ls44qm2xm" path="res://Assets/Rats/GreyRat.tscn" id="4_csy0c"]
+[ext_resource type="FontFile" uid="uid://clcwyhglwps5m" path="res://ThemesAndFonts/Fonts/Chivo/Chivo-Regular.ttf" id="5_5kj36"]
+
+[sub_resource type="TextMesh" id="TextMesh_yl1wm"]
+resource_local_to_scene = true
+material = ExtResource("2_v4bcu")
+text = "Rats In the 
+Washing Machine"
+font = ExtResource("1_7xr5i")
+font_size = 38
+depth = 2.635
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x5hns"]
+albedo_color = Color(0, 0.737255, 0.792157, 1)
+metallic_specular = 1.0
+roughness = 0.09
+emission = Color(1, 0.477866, 0.185537, 1)
+clearcoat_roughness = 0.0
+subsurf_scatter_strength = 0.36
+backlight_enabled = true
+backlight = Color(0.8, 0.027451, 0.572549, 1)
+refraction_scale = 0.29
+distance_fade_min_distance = 0.01
+distance_fade_max_distance = 1.0
+
+[sub_resource type="TextMesh" id="TextMesh_dfgt4"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_x5hns")
+text = "Rats In the 
+Washing Machine"
+font = ExtResource("1_7xr5i")
+font_size = 38
+depth = 0.0
+
+[sub_resource type="TextMesh" id="TextMesh_r7eog"]
+resource_local_to_scene = true
+material = ExtResource("2_v4bcu")
+text = "Rats In the 
+Washing Machine"
+font = ExtResource("1_7xr5i")
+font_size = 40
+depth = 0.0
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_gh7da"]
+
+[sub_resource type="Sky" id="Sky_p0fgk"]
+sky_material = SubResource("ProceduralSkyMaterial_gh7da")
+
+[sub_resource type="Environment" id="Environment_qb63q"]
+background_mode = 2
+background_energy_multiplier = 2.23
+sky = SubResource("Sky_p0fgk")
+ambient_light_color = Color(1, 0.713726, 0.533333, 1)
+glow_enabled = true
+glow_intensity = 2.74
+glow_strength = 1.08
+glow_blend_mode = 1
+fog_enabled = true
+fog_light_energy = 1.51
+fog_sun_scatter = 0.43
+fog_density = 0.0632
+fog_height_density = 0.3368
+adjustment_enabled = true
+adjustment_contrast = 1.5
+adjustment_saturation = 4.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gaa55"]
+blend_mode = 3
+albedo_color = Color(0, 0, 0, 1)
+emission_energy_multiplier = 0.0
+
+[sub_resource type="TextMesh" id="TextMesh_y40sb"]
+material = SubResource("StandardMaterial3D_gaa55")
+text = "A Surreal Poetry Maker"
+font = ExtResource("5_5kj36")
+depth = 0.0
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.992546, -0.121869, 0, 0.121601, 0.990364, 0.0662739, -0.00807676, -0.0657799, 0.997801, 0.058, -0.022, 0.108)
+visible = false
+mesh = SubResource("TextMesh_yl1wm")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.992546, -0.121869, 0, 0.121601, 0.990364, 0.0662739, -0.00807676, -0.0657799, 0.997801, 0.058, -0.022, 1.257)
+mesh = SubResource("TextMesh_dfgt4")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.992546, -0.121869, 0, 0.121601, 0.990364, 0.0662739, -0.00807676, -0.0657799, 0.997801, 0.058, -0.022, 1.219)
+mesh = SubResource("TextMesh_r7eog")
+
+[node name="WashingMachineSolo" parent="." instance=ExtResource("2_7sbs1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.714842, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_qb63q")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.988756, 0.0346545, 0.145464, 0, 0.972776, -0.231748, -0.149535, 0.229142, 0.961838, 0.361, -0.57, 2.195)
+current = true
+
+[node name="Camera3D3" type="Camera3D" parent="."]
+transform = Transform3D(0.988756, 0.0346545, 0.145464, 0, 0.972776, -0.231748, -0.149535, 0.229142, 0.961838, 0.361, -0.57, 2.195)
+visible = false
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.678, 1.246)
+mesh = SubResource("TextMesh_y40sb")
+
+[node name="ReflectionProbe" type="ReflectionProbe" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.33217)
+visible = false
+
+[node name="SpotLight3D" type="SpotLight3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, -39.7529)
+light_color = Color(0.658824, 0.517647, 1, 1)
+light_energy = 9.697
+light_indirect_energy = 1.054
+light_volumetric_fog_energy = 0.0
+shadow_enabled = true
+spot_range = 48.327
+spot_attenuation = 0.00064429
+spot_angle = 15.91
+
+[node name="Camera3D2" type="Camera3D" parent="."]
+transform = Transform3D(0.978513, 0.0858375, 0.187467, 0, 0.90922, -0.416315, -0.206184, 0.40737, 0.889684, 0.55657, -1.236, 2.64138)
+visible = false
+
+[node name="RatHolder" type="Node3D" parent="."]
+
+[node name="GreyRat" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(-1.10921e-08, 1, -4.22806e-08, -0.253758, -4.37114e-08, -0.967268, -0.967268, 0, 0.253758, 1, 0, 0)
+
+[node name="GreyRat2" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.921701, -0.345571, 0.176206, 0.386895, 0.786273, -0.481754, 0.0279339, 0.512206, 0.858408, -2.373, 1.318, 0)
+
+[node name="GreyRat3" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.921701, -0.345571, 0.176206, 0.386895, 0.786273, -0.481754, 0.027934, 0.512206, 0.858408, -2.373, -2.425, 0)
+
+[node name="GreyRat9" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.921701, -0.345571, 0.176206, 0.386895, 0.786273, -0.481754, 0.027934, 0.512206, 0.858408, -1.698, -0.498, 1.216)
+
+[node name="GreyRat4" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(-0.203731, 0.582415, 0.786948, 0.386895, 0.786273, -0.481754, -0.899337, 0.206318, -0.385522, 11.698, -2.317, -12.889)
+
+[node name="GreyRat5" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.819378, 0.525346, 0.229414, -0.278674, 0.714761, -0.641449, -0.500959, 0.461658, 0.73206, -21.852, 4.08, -12.889)
+
+[node name="GreyRat6" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.55086, -0.813665, 0.185749, 0.582568, 0.215498, -0.783693, 0.597635, 0.539917, 0.592724, 2.80706, -0.353297, -0.141973)
+
+[node name="GreyRat7" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(0.95424, 0.288579, 0.0784052, 1.33682e-08, 0.262189, -0.965016, -0.299041, 0.920858, 0.250191, 2.18387, -0.478854, -0.563866)
+
+[node name="GreyRat8" parent="RatHolder" instance=ExtResource("4_csy0c")]
+transform = Transform3D(-0.0232919, -0.0497171, 0.0581868, 0.0435958, 0.0413709, 0.0528001, -0.0629038, 0.0470815, 0.0150481, 2.90437, 3.39475, -2.0211)

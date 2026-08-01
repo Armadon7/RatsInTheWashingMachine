@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://1eiclk3kh716"
+path="res://.godot/imported/popsicleChocolate.obj-7f090cfcb72744845e4ec86817509d06.mesh"
+
+[deps]
+
+files=["res://.godot/imported/popsicleChocolate.obj-7f090cfcb72744845e4ec86817509d06.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/popsicleChocolate.obj"
+dest_files=["res://.godot/imported/popsicleChocolate.obj-7f090cfcb72744845e4ec86817509d06.mesh", "res://.godot/imported/popsicleChocolate.obj-7f090cfcb72744845e4ec86817509d06.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

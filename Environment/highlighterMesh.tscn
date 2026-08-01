@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://bheo01d37g010"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fr6ik"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_adihp"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_fr6ik")
+size = Vector3(2.317, 4.202, 2.359)
+
+[node name="HighlighterMesh" type="MeshInstance3D"]
+mesh = SubResource("BoxMesh_adihp")

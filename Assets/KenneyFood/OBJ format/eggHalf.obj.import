@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c2oxs14sbdra5"
+path="res://.godot/imported/eggHalf.obj-5b6c2f4bd36d926dd9f78fc0d7d73bf9.mesh"
+
+[deps]
+
+files=["res://.godot/imported/eggHalf.obj-5b6c2f4bd36d926dd9f78fc0d7d73bf9.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/eggHalf.obj"
+dest_files=["res://.godot/imported/eggHalf.obj-5b6c2f4bd36d926dd9f78fc0d7d73bf9.mesh", "res://.godot/imported/eggHalf.obj-5b6c2f4bd36d926dd9f78fc0d7d73bf9.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

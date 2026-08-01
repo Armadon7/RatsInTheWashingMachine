@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cbqqc8o1mc8yh"
+path="res://.godot/imported/salad.obj-0284e31fd60de4d99bc7b015c0c85e4c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/salad.obj-0284e31fd60de4d99bc7b015c0c85e4c.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/salad.obj"
+dest_files=["res://.godot/imported/salad.obj-0284e31fd60de4d99bc7b015c0c85e4c.mesh", "res://.godot/imported/salad.obj-0284e31fd60de4d99bc7b015c0c85e4c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

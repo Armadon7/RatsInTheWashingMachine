@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bdi16feblowao"
+path="res://.godot/imported/donutChocolate.obj-7e8c78bec846fbc822db77eddf672dfe.mesh"
+
+[deps]
+
+files=["res://.godot/imported/donutChocolate.obj-7e8c78bec846fbc822db77eddf672dfe.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/donutChocolate.obj"
+dest_files=["res://.godot/imported/donutChocolate.obj-7e8c78bec846fbc822db77eddf672dfe.mesh", "res://.godot/imported/donutChocolate.obj-7e8c78bec846fbc822db77eddf672dfe.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

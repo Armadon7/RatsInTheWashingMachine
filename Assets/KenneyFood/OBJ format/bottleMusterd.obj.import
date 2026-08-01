@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c8qmael8716dc"
+path="res://.godot/imported/bottleMusterd.obj-910c804761c52f04ba85fb0713367b0c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bottleMusterd.obj-910c804761c52f04ba85fb0713367b0c.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/bottleMusterd.obj"
+dest_files=["res://.godot/imported/bottleMusterd.obj-910c804761c52f04ba85fb0713367b0c.mesh", "res://.godot/imported/bottleMusterd.obj-910c804761c52f04ba85fb0713367b0c.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

@@ -1,0 +1,110 @@
+[gd_scene load_steps=9 format=3 uid="uid://bhjpe42gfbi22"]
+
+[ext_resource type="PackedScene" uid="uid://chfd0nnj11fbw" path="res://Assets/Globe/Globe.glb" id="1_asbia"]
+[ext_resource type="Script" path="res://Levels/Area3DDELETEME.gd" id="2_140lx"]
+[ext_resource type="Shape3D" uid="uid://c5ol80jwrtkvv" path="res://Levels/WorldWhereYoureGiantBasePlanetCollsionShape.tres" id="3_ok523"]
+[ext_resource type="PackedScene" uid="uid://b62ccy0var78s" path="res://Player/Character/Rat1.tscn" id="4_np5ci"]
+[ext_resource type="Environment" uid="uid://lo73r7eltyo7" path="res://Levels/BaseFogForLargeScene.tres" id="5_wmr6f"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_bhefd"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_w5efs"]
+
+[sub_resource type="GDScript" id="GDScript_k7cr5"]
+script/source = "extends SpringArm3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+#	add_excluded_object(get_parent_node_3d())
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	pass
+"
+
+[node name="WorldWhereYoureGiant" type="Node3D"]
+
+[node name="GlobeHolder" type="Node3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+
+[node name="Globe" parent="GlobeHolder" instance=ExtResource("1_asbia")]
+
+[node name="Area3D" type="Area3D" parent="GlobeHolder"]
+gravity_space_override = 3
+gravity_point = true
+gravity_point_center = Vector3(0, 0, 0)
+gravity_direction = Vector3(0, 0, 0)
+gravity = 19.6
+script = ExtResource("2_140lx")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="GlobeHolder/Area3D"]
+transform = Transform3D(15.4, 0, 0, 0, 15.4, 0, 0, 0, 15.4, 0, 0, 0)
+shape = SubResource("SphereShape3D_bhefd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="GlobeHolder"]
+physics_material_override = SubResource("PhysicsMaterial_w5efs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder/StaticBody3D"]
+transform = Transform3D(15.4, 0, 0, 0, 15.4, 0, 0, 0, 15.4, 0, 0, 0)
+shape = ExtResource("3_ok523")
+
+[node name="GlobeHolder2" type="Node3D" parent="."]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 19.6537, -33.5903)
+
+[node name="Globe" parent="GlobeHolder2" instance=ExtResource("1_asbia")]
+
+[node name="Area3D" type="Area3D" parent="GlobeHolder2"]
+gravity_space_override = 3
+gravity_point = true
+gravity_point_center = Vector3(0, 0, 0)
+gravity_direction = Vector3(0, 0, 0)
+gravity = 19.6
+script = ExtResource("2_140lx")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="GlobeHolder2/Area3D"]
+transform = Transform3D(15.4, 0, 0, 0, 15.4, 0, 0, 0, 15.4, 0, 0, 0)
+shape = SubResource("SphereShape3D_bhefd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="GlobeHolder2"]
+physics_material_override = SubResource("PhysicsMaterial_w5efs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GlobeHolder2/StaticBody3D"]
+transform = Transform3D(15.4, 0, 0, 0, 15.4, 0, 0, 0, 15.4, 0, 0, 0)
+shape = ExtResource("3_ok523")
+
+[node name="HolderNode_Player" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 15.9836, -0.0133924)
+
+[node name="Rat1" parent="HolderNode_Player" instance=ExtResource("4_np5ci")]
+
+[node name="SpringArm3D" type="SpringArm3D" parent="HolderNode_Player/Rat1"]
+transform = Transform3D(1, 0, 0, 0, 0.914558, 0.404455, 0, -0.404455, 0.914558, 0, 2.47638, 0)
+spring_length = 4.0
+margin = 0.2
+script = SubResource("GDScript_k7cr5")
+
+[node name="Camera3D" type="Camera3D" parent="HolderNode_Player/Rat1/SpringArm3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.19897, 4.89898)
+current = true
+
+[node name="Camera3D2" type="Camera3D" parent="HolderNode_Player/Rat1/SpringArm3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = ExtResource("5_wmr6f")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 1.43222, 103.858, 0)
+light_color = Color(0.858824, 0.796078, 0.662745, 1)
+light_energy = 6.333
+light_bake_mode = 1
+shadow_enabled = true
+directional_shadow_mode = 0
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(-0.5, 0, 0.866025, 0, 1, 0, -0.866025, 0, -0.5, 21, 12.831, -1)
+
+[connection signal="body_entered" from="GlobeHolder/Area3D" to="GlobeHolder/Area3D" method="_on_body_entered"]
+[connection signal="body_entered" from="GlobeHolder2/Area3D" to="GlobeHolder2/Area3D" method="_on_body_entered"]

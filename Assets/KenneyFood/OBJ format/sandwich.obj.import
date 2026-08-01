@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dx1f65t2w5fxl"
+path="res://.godot/imported/sandwich.obj-f84e89e554645261745d1123ee2286cf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sandwich.obj-f84e89e554645261745d1123ee2286cf.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/sandwich.obj"
+dest_files=["res://.godot/imported/sandwich.obj-f84e89e554645261745d1123ee2286cf.mesh", "res://.godot/imported/sandwich.obj-f84e89e554645261745d1123ee2286cf.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

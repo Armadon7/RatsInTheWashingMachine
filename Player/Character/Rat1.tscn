@@ -1,0 +1,52 @@
+[gd_scene load_steps=9 format=3 uid="uid://b62ccy0var78s"]
+
+[ext_resource type="PackedScene" uid="uid://dal2ls44qm2xm" path="res://Assets/Rats/GreyRat.tscn" id="1_64b5u"]
+[ext_resource type="Script" path="res://Player/Character/PlayerControlScript.gd" id="1_qssw3"]
+[ext_resource type="Script" path="res://TextPopUps/TextPopUpInstancerVersion2.gd" id="3_h0uvo"]
+[ext_resource type="AudioStream" uid="uid://xadxpo7ianka" path="res://Assets/Sounds/386706__tommy_mooney__wings-flapping.wav" id="4_muxmk"]
+[ext_resource type="AudioStream" uid="uid://cn01iofw2ihap" path="res://Assets/Sounds/523687__bendyboi__suction-pop.wav" id="5_64cxf"]
+[ext_resource type="Script" path="res://Player/Character/GravityControllerScript.gd" id="6_lxv70"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xiu70"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_07wok"]
+radius = 0.55
+height = 2.4
+
+[node name="Rat1" type="CharacterBody3D"]
+motion_mode = 1
+script = ExtResource("1_qssw3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.58167, -0.430165)
+shape = SubResource("CapsuleShape3D_xiu70")
+
+[node name="GreyRatFromAssetsRats" parent="." instance=ExtResource("1_64b5u")]
+
+[node name="Area3D" type="Area3D" parent="."]
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0.66, -0.43)
+shape = SubResource("CapsuleShape3D_07wok")
+
+[node name="InstancerNode_TextPopUp" type="Node3D" parent="."]
+script = ExtResource("3_h0uvo")
+
+[node name="JumpSoundAudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("4_muxmk")
+
+[node name="PickUpItemSoundAudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("5_64cxf")
+
+[node name="GravityController" type="Node3D" parent="."]
+script = ExtResource("6_lxv70")
+
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.792176)
+target_position = Vector3(0, -3, -3)
+
+[node name="RayCast3DGRAVITY" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+
+[connection signal="area_entered" from="Area3D" to="GravityController" method="_on_area_3d_area_entered"]
+[connection signal="body_entered" from="Area3D" to="InstancerNode_TextPopUp" method="_on_area_3d_body_entered"]

@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b2q5k75vyiddf"
+path="res://.godot/imported/leek.obj-027714a2724c110d6bf54fa9cc6bb41d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/leek.obj-027714a2724c110d6bf54fa9cc6bb41d.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/leek.obj"
+dest_files=["res://.godot/imported/leek.obj-027714a2724c110d6bf54fa9cc6bb41d.mesh", "res://.godot/imported/leek.obj-027714a2724c110d6bf54fa9cc6bb41d.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true

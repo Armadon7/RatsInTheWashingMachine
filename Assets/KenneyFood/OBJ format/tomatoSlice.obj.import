@@ -1,0 +1,21 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cp4f5f6vmnv1j"
+path="res://.godot/imported/tomatoSlice.obj-b888d00b77d2a3a844806a5bb2e53430.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tomatoSlice.obj-b888d00b77d2a3a844806a5bb2e53430.mesh"]
+
+source_file="res://Assets/KenneyFood/OBJ format/tomatoSlice.obj"
+dest_files=["res://.godot/imported/tomatoSlice.obj-b888d00b77d2a3a844806a5bb2e53430.mesh", "res://.godot/imported/tomatoSlice.obj-b888d00b77d2a3a844806a5bb2e53430.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
